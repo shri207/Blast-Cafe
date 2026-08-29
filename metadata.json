@@ -1,0 +1,6 @@
+{
+  "name": "Blast Cafe - Fried Chicken & Fast Food",
+  "description": "Royapettah's favourite fried chicken café in Chennai. Bold flavours, loaded fries, burgers, milkshakes & combos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
